@@ -160,12 +160,6 @@ Focuses on animations, transitions, and polished UI design.
 
 ---
 
-## Contact
-
-- Author: *Pallavi Kalwa*
-
----
-
 ## License
 
 This work is licensed under the MIT License. Replace with your preferred license.
